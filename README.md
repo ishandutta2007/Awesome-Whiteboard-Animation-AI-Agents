@@ -82,6 +82,8 @@ This repository tracks notable **SaaS platforms** and **open-source projects** b
 - **[Synfig Studio](https://github.com/synfig/synfig)** [![Stars](https://img.shields.io/github/stars/synfig/synfig?style=social&color=white)](https://github.com/synfig/synfig/stargazers)  
   Open-source 2D vector animation software with powerful bone rigging and cut-out animation capabilities.
 
+
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** — Open-source (MIT) animated whiteboard lesson playback, structured drawing protocol and model-comparison benchmark; new generation requires API keys.
 ### Additional Open-Source Tools & Pipelines
 
 - **Stable Diffusion + ControlNet** for generating whiteboard-style frames.
